@@ -1,6 +1,6 @@
 # ¿Cómo crear y usar InputManager?
 
-## Creación
+## Creando InputManager
 ```JAVA
 public class YourMainPluginClass extends JavaPlugin {
 
@@ -11,7 +11,7 @@ public class YourMainPluginClass extends JavaPlugin {
 ```
 Lo ideal es crearlo dentro de nuestra clase que extiende de JavaPlugin.
 
-## Registrando
+## Registrando InputManager
 ```JAVA
 public class YourMainPluginClass extends JavaPlugin {
 
